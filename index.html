@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Unique Pathology Lab - Professional medical testing services in Pune. Accurate, reliable, and fast results.">
+  <title>Unique Pathology Lab – Accurate | Caring | Instant</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Scroll Progress -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ═══════════════ HEADER ═══════════════ -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a class="nav-brand" href="#home" onclick="scrollToSection('home')">
+      <img src="logo.jpg" alt="Unique Pathology Lab" class="logo-img" onerror="this.style.display='none'">
+      <div>
+        <div class="logo-name">Unique Pathology Lab</div>
+        <div class="logo-tag">Accurate · Caring · Instant</div>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home"      class="nav-link active" onclick="navClick(this,'home')"><i class="fas fa-home"></i><span>Home</span></a>
+      <a href="#pathology" class="nav-link" onclick="navClick(this,'pathology')"><i class="fas fa-vial"></i><span>Pathology</span></a>
+      <a href="#blood"     class="nav-link" onclick="navClick(this,'blood')"><i class="fas fa-tint"></i><span>Blood Tests</span></a>
+      <a href="#other"     class="nav-link" onclick="navClick(this,'other')"><i class="fas fa-stethoscope"></i><span>Other Tests</span></a>
+      <a href="#about"     class="nav-link" onclick="navClick(this,'about')"><i class="fas fa-info-circle"></i><span>About</span></a>
+      <a href="#contact"   class="nav-link nav-cta" onclick="navClick(this,'contact')"><i class="fas fa-phone"></i><span>Contact</span></a>
+    </nav>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══════════════ HERO ═══════════════ -->
+<section id="home" class="section-block">
+  <div class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text" data-aos>
+          <div class="hero-badge"><i class="fas fa-award"></i> Trusted Medical Testing Since 2019</div>
+          <h1>Your Health,<br><span class="hl">Our Priority</span></h1>
+          <p class="hero-sub">Accurate, reliable, and fast pathology testing services with state-of-the-art equipment and caring professionals — right at your doorstep.</p>
+          <div class="hero-chips">
+            <span><i class="fas fa-clock"></i> Quick Results</span>
+            <span><i class="fas fa-shield-alt"></i> 100% Accurate</span>
+            <span><i class="fas fa-home"></i> Home Collection</span>
+          </div>
+          <div class="hero-btns">
+            <a href="#contact" onclick="scrollToSection('contact')" class="btn-solid"><i class="fas fa-phone"></i> Book Now</a>
+            <a href="#pathology" onclick="scrollToSection('pathology')" class="btn-outline"><i class="fas fa-list"></i> View Tests</a>
+          </div>
+        </div>
+        <div class="hero-visual" data-aos>
+          <div class="hero-img-wrap">
+            <img src="https://images.pexels.com/photos/3825527/pexels-photo-3825527.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Lab" class="hero-img">
+            <div class="badge-float badge-1"><i class="fas fa-microscope"></i> Advanced Lab</div>
+            <div class="badge-float badge-2"><i class="fas fa-certificate"></i> Certified</div>
+            <div class="badge-float badge-3"><i class="fas fa-user-md"></i> Expert Staff</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Row -->
+      <div class="stats-row">
+        <div class="stat-box"><i class="fas fa-users"></i><div><strong>10,000+</strong><span>Happy Patients</span></div></div>
+        <div class="stat-box"><i class="fas fa-vial"></i><div><strong>50+</strong><span>Test Types</span></div></div>
+        <div class="stat-box"><i class="fas fa-clock"></i><div><strong>24/7</strong><span>Service</span></div></div>
+        <div class="stat-box"><i class="fas fa-award"></i><div><strong>5+</strong><span>Years Exp.</span></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Choose Us -->
+  <div class="why-us">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-badge">Our Services</span>
+        <h2>Why Choose Unique Pathology Lab?</h2>
+        <p>Comprehensive medical testing with the highest standards of accuracy and care.</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-home"></i></div><h3>Home Collection</h3><p>Convenient sample collection from the comfort of your home with trained professionals.</p></div>
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-clock"></i></div><h3>Quick Results</h3><p>Fast turnaround time with accurate results delivered within 2–3 hours.</p></div>
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-shield-alt"></i></div><h3>100% Accurate</h3><p>State-of-the-art equipment and experienced technicians ensure precise results.</p></div>
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-user-md"></i></div><h3>Expert Team</h3><p>Qualified pathologists and lab technicians with years of experience.</p></div>
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-mobile-alt"></i></div><h3>Digital Reports</h3><p>Receive your test reports digitally via WhatsApp and email instantly.</p></div>
+        <div class="why-card" data-aos><div class="why-icon"><i class="fas fa-rupee-sign"></i></div><h3>Affordable</h3><p>Competitive pricing with no hidden charges and transparent billing.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Search -->
+  <div class="quick-search">
+    <div class="container">
+      <div class="sec-head">
+        <h2>Quick Test Search</h2>
+        <p>Find the test you need instantly</p>
+      </div>
+      <div class="search-bar">
+        <i class="fas fa-search"></i>
+        <input type="text" id="testSearch" placeholder="Search tests — CBC, Blood Sugar, Thyroid…">
+      </div>
+      <div class="tag-group" id="testTags">
+        <span class="tag" data-target="blood">Complete Blood Count</span>
+        <span class="tag" data-target="blood">Blood Sugar</span>
+        <span class="tag" data-target="blood">Thyroid Profile</span>
+        <span class="tag" data-target="blood">Liver Function</span>
+        <span class="tag" data-target="blood">Kidney Function</span>
+        <span class="tag" data-target="other">Urine Analysis</span>
+        <span class="tag" data-target="pathology">Haematology</span>
+        <span class="tag" data-target="pathology">Serology</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ PATHOLOGY ═══════════════ -->
+<section id="pathology" class="section-block alt-bg">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge">Pathology Tests</span>
+      <h2>Comprehensive Pathology Testing</h2>
+      <p>Advanced pathological examinations with precise diagnostic capabilities</p>
+    </div>
+    <div class="path-grid">
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon teal"><i class="fas fa-tint"></i></div><h3>Haematology</h3></div>
+        <p>Complete blood-related investigations</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> HB%</li>
+          <li><i class="fas fa-check-circle"></i> Hemogram / CBC with PBS</li>
+          <li><i class="fas fa-check-circle"></i> ESR</li>
+          <li><i class="fas fa-check-circle"></i> Blood Group & Rh Typing</li>
+          <li><i class="fas fa-check-circle"></i> Malaria Antigen Test</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Ferritin</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon blue"><i class="fas fa-flask"></i></div><h3>Clinical Biochemistry</h3></div>
+        <p>Biochemical investigations for diagnosis</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> BSL — Random, Fasting & PP</li>
+          <li><i class="fas fa-check-circle"></i> HBA1C (Glycosylated Hemoglobin)</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Calcium / Sr. Amylase</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon orange"><i class="fas fa-vial"></i></div><h3>Liver Function Test</h3></div>
+        <p>Liver profile testing</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Sr. Bilirubin</li>
+          <li><i class="fas fa-check-circle"></i> SGOT / SGPT</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Alkaline Phosphatase</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Proteins, Albumin & Globulin</li>
+          <li><i class="fas fa-check-circle"></i> GGT</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon purple"><i class="fas fa-procedures"></i></div><h3>Renal Function Test</h3></div>
+        <p>Kidney function analysis</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Blood Urea</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Creatinine</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Uric Acid</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Electrolytes (Na/K/Cl)</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon red"><i class="fas fa-heartbeat"></i></div><h3>Lipid Profile</h3></div>
+        <p>Cholesterol & heart risk indicators</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Total Cholesterol</li>
+          <li><i class="fas fa-check-circle"></i> Sr. Triglycerides</li>
+          <li><i class="fas fa-check-circle"></i> HDL / LDL</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon green"><i class="fas fa-virus"></i></div><h3>Serology</h3></div>
+        <p>Antigen & antibody testing</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Widal Test</li>
+          <li><i class="fas fa-check-circle"></i> HIV (Rapid)</li>
+          <li><i class="fas fa-check-circle"></i> HBsAg</li>
+          <li><i class="fas fa-check-circle"></i> Dengue NS1 / IgG / IgM</li>
+          <li><i class="fas fa-check-circle"></i> VDRL</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon indigo"><i class="fas fa-dna"></i></div><h3>Special Tests</h3></div>
+        <p>Advanced diagnostic evaluations</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Thyroid Function (TSH, T3, T4)</li>
+          <li><i class="fas fa-check-circle"></i> Hormonal Assays (LH, FSH)</li>
+          <li><i class="fas fa-check-circle"></i> Vitamin D3, B12</li>
+          <li><i class="fas fa-check-circle"></i> CA-125, Beta-HCG</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon teal"><i class="fas fa-microscope"></i></div><h3>Histopathology</h3></div>
+        <p>Microscopic tissue examination</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Biopsy Examination</li>
+          <li><i class="fas fa-check-circle"></i> Cancer Screening</li>
+          <li><i class="fas fa-check-circle"></i> Inflammatory Conditions</li>
+        </ul>
+      </div>
+      <div class="path-card" data-aos>
+        <div class="path-card-head"><div class="path-icon blue"><i class="fas fa-shield-virus"></i></div><h3>Immunology</h3></div>
+        <p>Immune system function testing</p>
+        <ul class="test-list">
+          <li><i class="fas fa-check-circle"></i> Autoimmune Markers</li>
+          <li><i class="fas fa-check-circle"></i> Allergy Testing</li>
+          <li><i class="fas fa-check-circle"></i> Tumor Markers</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Expertise Banner -->
+    <div class="expertise-banner">
+      <div class="exp-item"><i class="fas fa-microscope"></i><div><h4>Advanced Equipment</h4><p>State-of-the-art microscopy and automated systems</p></div></div>
+      <div class="exp-item"><i class="fas fa-user-md"></i><div><h4>Expert Pathologists</h4><p>Board-certified specialists with deep experience</p></div></div>
+      <div class="exp-item"><i class="fas fa-clock"></i><div><h4>Quick Turnaround</h4><p>Fast reporting without compromising on accuracy</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ BLOOD TESTS ═══════════════ -->
+<section id="blood" class="section-block">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge">Blood Testing</span>
+      <h2>Comprehensive Blood Analysis</h2>
+      <p>Complete range of blood tests for health monitoring and disease detection</p>
+    </div>
+    <div class="accordion-grid">
+
+      <div class="acc-card" data-aos>
+        <div class="acc-head" onclick="toggleAcc(this)">
+          <div class="acc-title"><div class="acc-dot red"></div><div><h3>Complete Blood Count (CBC)</h3><p>Comprehensive analysis of blood cells</p></div></div>
+          <i class="fas fa-chevron-down acc-icon"></i>
+        </div>
+        <div class="acc-body">
+          <div class="acc-content">
+            <h4>What it measures:</h4>
+            <ul><li>Red Blood Cell Count (RBC)</li><li>White Blood Cell Count (WBC)</li><li>Platelet Count</li><li>Hemoglobin Level</li><li>Hematocrit</li></ul>
+            <h4 style="margin-top:1rem">Normal Ranges:</h4>
+            <div class="range-table">
+              <div class="range-row"><span>RBC (Male)</span><span class="val">4.5–5.5 million/μL</span></div>
+              <div class="range-row"><span>RBC (Female)</span><span class="val">4.0–5.0 million/μL</span></div>
+              <div class="range-row"><span>WBC</span><span class="val">4,000–11,000/μL</span></div>
+              <div class="range-row"><span>Platelets</span><span class="val">150,000–450,000/μL</span></div>
+              <div class="range-row"><span>Hemoglobin (M)</span><span class="val">13.5–17.5 g/dL</span></div>
+              <div class="range-row"><span>Hemoglobin (F)</span><span class="val">12.0–16.0 g/dL</span></div>
+            </div>
+            <button class="copy-btn" data-id="cbc-content"><i class="fas fa-copy"></i> Copy Info</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-card" data-aos>
+        <div class="acc-head" onclick="toggleAcc(this)">
+          <div class="acc-title"><div class="acc-dot blue"></div><div><h3>Blood Sugar Tests</h3><p>Glucose monitoring for diabetes screening</p></div></div>
+          <i class="fas fa-chevron-down acc-icon"></i>
+        </div>
+        <div class="acc-body">
+          <div class="acc-content" id="cbc-content">
+            <h4>Test Types:</h4>
+            <ul><li>Fasting Blood Sugar (FBS)</li><li>Random Blood Sugar (RBS)</li><li>Post Prandial (PPBS)</li><li>HbA1c</li></ul>
+            <h4 style="margin-top:1rem">Normal Ranges:</h4>
+            <div class="range-table">
+              <div class="range-row"><span>Fasting</span><span class="val">70–100 mg/dL</span></div>
+              <div class="range-row"><span>Random</span><span class="val">&lt;140 mg/dL</span></div>
+              <div class="range-row"><span>Post Prandial</span><span class="val">&lt;140 mg/dL</span></div>
+              <div class="range-row"><span>HbA1c</span><span class="val">&lt;5.7%</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-card" data-aos>
+        <div class="acc-head" onclick="toggleAcc(this)">
+          <div class="acc-title"><div class="acc-dot green"></div><div><h3>Thyroid Function Tests</h3><p>Complete thyroid hormone analysis</p></div></div>
+          <i class="fas fa-chevron-down acc-icon"></i>
+        </div>
+        <div class="acc-body">
+          <div class="acc-content">
+            <h4>Parameters:</h4>
+            <ul><li>TSH</li><li>T3 (Triiodothyronine)</li><li>T4 (Thyroxine)</li><li>Free T3 & Free T4</li></ul>
+            <h4 style="margin-top:1rem">Normal Ranges:</h4>
+            <div class="range-table">
+              <div class="range-row"><span>TSH</span><span class="val">0.4–4.0 mIU/L</span></div>
+              <div class="range-row"><span>T3</span><span class="val">80–200 ng/dL</span></div>
+              <div class="range-row"><span>T4</span><span class="val">5.0–12.0 μg/dL</span></div>
+              <div class="range-row"><span>Free T4</span><span class="val">0.8–1.8 ng/dL</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-card" data-aos>
+        <div class="acc-head" onclick="toggleAcc(this)">
+          <div class="acc-title"><div class="acc-dot orange"></div><div><h3>Lipid Profile</h3><p>Cholesterol & cardiovascular risk</p></div></div>
+          <i class="fas fa-chevron-down acc-icon"></i>
+        </div>
+        <div class="acc-body">
+          <div class="acc-content">
+            <h4>Components:</h4>
+            <ul><li>Total Cholesterol</li><li>LDL (Bad Cholesterol)</li><li>HDL (Good Cholesterol)</li><li>Triglycerides</li></ul>
+            <h4 style="margin-top:1rem">Normal Ranges:</h4>
+            <div class="range-table">
+              <div class="range-row"><span>Total Cholesterol</span><span class="val">&lt;200 mg/dL</span></div>
+              <div class="range-row"><span>LDL</span><span class="val">&lt;100 mg/dL</span></div>
+              <div class="range-row"><span>HDL (M)</span><span class="val">&gt;40 mg/dL</span></div>
+              <div class="range-row"><span>Triglycerides</span><span class="val">&lt;150 mg/dL</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="note-box">
+      <h4><i class="fas fa-exclamation-triangle"></i> Important Notes</h4>
+      <ul>
+        <li>Fasting tests require 10–12 hours of fasting before collection</li>
+        <li>Normal ranges may vary slightly between laboratories</li>
+        <li>Results should always be interpreted by a qualified healthcare provider</li>
+        <li>Inform your doctor about all medications as they may affect results</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ OTHER TESTS ═══════════════ -->
+<section id="other" class="section-block alt-bg">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge">Additional Services</span>
+      <h2>Other Medical Tests</h2>
+      <p>Comprehensive diagnostic services beyond blood testing</p>
+    </div>
+    <div class="other-grid">
+      <div class="other-card" data-aos>
+        <div class="other-icon orange"><i class="fas fa-flask"></i></div>
+        <h3>Urine Analysis</h3>
+        <p>Complete urine examination for kidney function, infections, and metabolic disorders.</p>
+        <div class="tag-row"><span class="mini-tag">Protein</span><span class="mini-tag">Glucose</span><span class="mini-tag">Microscopy</span><span class="mini-tag">Culture</span></div>
+      </div>
+      <div class="other-card" data-aos>
+        <div class="other-icon indigo"><i class="fas fa-dna"></i></div>
+        <h3>Genetic Testing</h3>
+        <p>DNA analysis for hereditary conditions and genetic predispositions.</p>
+        <div class="tag-row"><span class="mini-tag">Paternity</span><span class="mini-tag">Hereditary</span><span class="mini-tag">Pharmacogenomics</span></div>
+      </div>
+    </div>
+
+    <div class="cap-grid">
+      <div class="cap-card" data-aos><i class="fas fa-microscope"></i><h4>Advanced Equipment</h4><p>State-of-the-art diagnostic equipment</p></div>
+      <div class="cap-card" data-aos><i class="fas fa-user-md"></i><h4>Expert Technicians</h4><p>Certified professionals with years of experience</p></div>
+      <div class="cap-card" data-aos><i class="fas fa-shield-alt"></i><h4>Quality Assurance</h4><p>Rigorous quality control measures</p></div>
+      <div class="cap-card" data-aos><i class="fas fa-clock"></i><h4>Quick Turnaround</h4><p>Fast processing without compromising accuracy</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ ABOUT ═══════════════ -->
+<section id="about" class="section-block">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge">About Us</span>
+      <h2>Your Trusted Healthcare Partner</h2>
+      <p>Committed to providing accurate, reliable, and timely medical testing services</p>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-card" data-aos><div class="about-icon"><i class="fas fa-history"></i></div><h3>5+ Years Experience</h3><p>A decade of excellence in medical testing with thousands of satisfied patients.</p></div>
+      <div class="about-card" data-aos><div class="about-icon"><i class="fas fa-certificate"></i></div><h3>Certified Laboratory</h3><p>Fully accredited lab meeting international quality standards.</p></div>
+      <div class="about-card" data-aos><div class="about-icon"><i class="fas fa-users"></i></div><h3>Expert Team</h3><p>Qualified pathologists and technicians dedicated to accuracy.</p></div>
+      <div class="about-card" data-aos><div class="about-icon"><i class="fas fa-award"></i></div><h3>Quality Excellence</h3><p>Highest standards of quality and patient care maintained always.</p></div>
+    </div>
+
+    <div class="commitment-strip">
+      <div class="commit-item"><i class="fas fa-shield-alt"></i><div><h4>Accuracy & Reliability</h4><p>State-of-the-art equipment and rigorous quality control ensure precise results every time.</p></div></div>
+      <div class="commit-item"><i class="fas fa-clock"></i><div><h4>Timely Service</h4><p>Quick turnaround times without compromising on quality or accuracy.</p></div></div>
+      <div class="commit-item"><i class="fas fa-user-shield"></i><div><h4>Patient Privacy</h4><p>Strict confidentiality protocols to protect your health information.</p></div></div>
+      <div class="commit-item"><i class="fas fa-home"></i><div><h4>Home Collection</h4><p>Convenient sample collection at your home with trained professionals.</p></div></div>
+    </div>
+
+    <div class="disclaimer-box">
+      <i class="fas fa-info-circle"></i>
+      <div><h4>Important Disclaimer</h4><p>All test results should be interpreted by qualified healthcare professionals. This information is for educational purposes only. Always consult your doctor for proper medical advice.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ CONTACT ═══════════════ -->
+<section id="contact" class="section-block alt-bg">
+  <div class="container">
+    <div class="sec-head">
+      <span class="sec-badge">Get In Touch</span>
+      <h2>Book Your Test Today</h2>
+      <p>Fill out the form and we'll contact you on WhatsApp</p>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Form -->
+      <div class="contact-form-box">
+        <div class="form-header"><i class="fab fa-whatsapp"></i><h3>Send via WhatsApp</h3></div>
+        <form id="whatsappForm">
+          <div class="field"><label>Patient Name *</label><input type="text" id="patientName" placeholder="Enter full name" required></div>
+          <div class="field"><label>Phone Number *</label><input type="tel" id="phoneNumber" placeholder="+91 XXXXXXXXXX" required></div>
+          <div class="field"><label>Age *</label><input type="text" id="age" placeholder="e.g. 28" required></div>
+          <div class="field"><label>Address *</label><textarea id="address" rows="3" placeholder="Your full address..." required></textarea></div>
+
+          <div class="field">
+            <label>Upload / Take Photo (Optional)</label>
+            <input type="file" id="camera" accept="image/*" capture="environment" style="display:none" onchange="handleFile(event)">
+            <input type="file" id="gallery" accept="image/*,application/pdf" style="display:none" onchange="handleFile(event)">
+            <div class="upload-btns">
+              <button type="button" class="up-btn" onclick="document.getElementById('camera').click()"><i class="fas fa-camera"></i> Take Photo</button>
+              <button type="button" class="up-btn" onclick="document.getElementById('gallery').click()"><i class="fas fa-upload"></i> Upload File</button>
+            </div>
+            <div id="imagePreview" class="preview-box" style="display:none">
+              <img id="previewImage" alt="Preview" style="display:none">
+              <p id="fileName"></p>
+            </div>
+          </div>
+
+          <div class="field"><label>Note (Optional)</label><textarea id="optionalText" rows="2" placeholder="Any additional information…"></textarea></div>
+
+          <div class="field">
+            <label>Location (Optional)</label>
+            <div class="loc-row">
+              <input type="text" id="location" placeholder="Detect or type coordinates…">
+              <button type="button" class="loc-btn" onclick="getLocation()"><i class="fas fa-map-marker-alt"></i> Detect</button>
+            </div>
+          </div>
+
+          <button type="submit" class="submit-btn"><i class="fab fa-whatsapp"></i> Send on WhatsApp</button>
+        </form>
+      </div>
+
+      <!-- Info Panel -->
+      <div class="contact-info-panel">
+        <h3>Contact Information</h3>
+        <div class="info-items">
+          <div class="info-item"><div class="info-icon"><i class="fas fa-phone"></i></div><div><h4>Phone</h4><p>+91 7796747796</p><p>+91 7218686012</p></div></div>
+          <div class="info-item"><div class="info-icon"><i class="fas fa-envelope"></i></div><div><h4>Email</h4><p>uniquepathologylab@gmail.com</p></div></div>
+          <div class="info-item"><div class="info-icon"><i class="fas fa-map-marker-alt"></i></div><div><h4>Address</h4><p>Unique Agents Road, Near Poonam Sweets, Pune 412 105</p></div></div>
+          <div class="info-item"><div class="info-icon"><i class="fas fa-clock"></i></div><div><h4>Working Hours</h4><p>Mon–Sat: 7:00 AM – 10:30 PM</p><p>Sun: 7:00 AM – 10:00 PM</p></div></div>
+        </div>
+        <div class="lab-photo">
+          <img src="lab shop image.jpg" alt="Our Lab" onerror="this.parentElement.style.display='none'">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════ MAP ═══════════════ -->
+<div class="map-section">
+  <div class="container">
+    <div class="map-header">
+      <h3><i class="fas fa-map-marker-alt"></i> Find Us</h3>
+      <p>Visit our laboratory for sample collection and consultation</p>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.141113242663!2d73.8724941!3d18.6777292!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c9001434a233%3A0xe96110ccfc6b34e5!2sUnique%20Pathology%20Lab!5e0!3m2!1sen!2sin!4v1692689400000"
+        width="100%" height="380" style="border:0" allowfullscreen loading="lazy" title="Unique Pathology Lab Location"></iframe>
+    </div>
+    <div class="map-cta">
+      <a href="https://maps.google.com/?q=Unique+Pathology+Lab+Pune" target="_blank" class="map-btn"><i class="fas fa-directions"></i> Get Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="foot-logo"><i class="fas fa-microscope"></i><span>Unique Pathology Lab</span></div>
+        <p>Professional medical testing services — Accurate, Caring, Instant.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#pathology" onclick="scrollToSection('pathology')">Pathology</a>
+        <a href="#blood" onclick="scrollToSection('blood')">Blood Tests</a>
+        <a href="#other" onclick="scrollToSection('other')">Other Tests</a>
+        <a href="#contact" onclick="scrollToSection('contact')">Home Collection</a>
+      </div>
+      <div class="foot-col">
+        <h4>Quick Links</h4>
+        <a href="#about" onclick="scrollToSection('about')">About Us</a>
+        <a href="#contact" onclick="scrollToSection('contact')">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#contact" onclick="scrollToSection('contact')">Book Appointment</a>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+917796747796">+91 7796747796</a>
+        <a href="tel:+917218686012">+91 7218686012</a>
+        <a href="mailto:uniquepathologylab@gmail.com">uniquepathologylab@gmail.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2025 Unique Pathology Lab. All rights reserved. | Baburao patil.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<!-- Modal -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal()">
+  <div class="modal-box" onclick="event.stopPropagation()">
+    <button class="modal-close" onclick="closeModal()"><i class="fas fa-times"></i></button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+<script>
+// ── Nav & Scroll ──
+function scrollToSection(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const hh = document.querySelector('.header').offsetHeight;
+  const top = el.getBoundingClientRect().top + window.scrollY - hh - 12;
+  window.scrollTo({ top, behavior: 'smooth' });
+}
+function navClick(el, id) {
+  document.querySelectorAll('.nav-link').forEach(n => n.classList.remove('active'));
+  el.classList.add('active');
+  toggleMenu(false);
+  event.preventDefault();
+  scrollToSection(id);
+}
+function toggleMenu(force) {
+  const nav = document.getElementById('navLinks');
+  const ham = document.getElementById('hamburger');
+  const open = force !== undefined ? force : !nav.classList.contains('open');
+  nav.classList.toggle('open', open);
+  ham.classList.toggle('open', open);
+}
+
+// Scroll progress & back-to-top & active nav
+window.addEventListener('scroll', () => {
+  const doc = document.documentElement;
+  const pct = (window.scrollY / (doc.scrollHeight - doc.clientHeight)) * 100;
+  document.getElementById('scrollProgress').style.width = pct + '%';
+  document.getElementById('backTop').classList.toggle('show', window.scrollY > 350);
+  document.querySelector('.header').classList.toggle('scrolled', window.scrollY > 60);
+  // Active nav on scroll
+  const sections = document.querySelectorAll('.section-block');
+  const hh = document.querySelector('.header').offsetHeight;
+  sections.forEach(sec => {
+    const top = sec.getBoundingClientRect().top;
+    if (top < hh + 80 && top > -(sec.offsetHeight - hh - 80)) {
+      document.querySelectorAll('.nav-link').forEach(n => {
+        n.classList.toggle('active', n.getAttribute('href') === '#' + sec.id);
+      });
+    }
+  });
+});
+
+// AOS (simple)
+const aosEls = document.querySelectorAll('[data-aos]');
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+}, { threshold: 0.1 });
+aosEls.forEach(el => observer.observe(el));
+
+// ── Accordion ──
+function toggleAcc(head) {
+  const card = head.closest('.acc-card');
+  const open = card.classList.contains('open');
+  document.querySelectorAll('.acc-card').forEach(c => c.classList.remove('open'));
+  if (!open) card.classList.add('open');
+}
+
+// ── Search Tags ──
+document.getElementById('testSearch').addEventListener('input', function() {
+  const q = this.value.toLowerCase();
+  document.querySelectorAll('.tag').forEach(t => {
+    t.style.display = t.textContent.toLowerCase().includes(q) ? '' : 'none';
+  });
+});
+document.querySelectorAll('.tag').forEach(t => {
+  t.addEventListener('click', () => scrollToSection(t.dataset.target));
+});
+
+// ── File Upload ──
+function handleFile(e) {
+  const file = e.target.files[0];
+  if (!file) return;
+  const preview = document.getElementById('imagePreview');
+  const img = document.getElementById('previewImage');
+  const name = document.getElementById('fileName');
+  preview.style.display = 'block';
+  name.textContent = file.name;
+  if (file.type.startsWith('image/')) {
+    const reader = new FileReader();
+    reader.onload = ev => { img.src = ev.target.result; img.style.display = 'block'; };
+    reader.readAsDataURL(file);
+  } else { img.style.display = 'none'; }
+}
+
+// ── Location ──
+function getLocation() {
+  if (!navigator.geolocation) { alert('Geolocation not supported'); return; }
+  navigator.geolocation.getCurrentPosition(pos => {
+    document.getElementById('location').value = `${pos.coords.latitude.toFixed(6)}, ${pos.coords.longitude.toFixed(6)}`;
+  }, err => alert('Error: ' + err.message), { enableHighAccuracy: true });
+}
+
+// ── WhatsApp Form ──
+document.getElementById('whatsappForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const name    = document.getElementById('patientName').value.trim();
+  const phone   = document.getElementById('phoneNumber').value.trim();
+  const age     = document.getElementById('age').value.trim();
+  const address = document.getElementById('address').value.trim();
+  const loc     = document.getElementById('location').value.trim() || 'Not provided';
+  const note    = document.getElementById('optionalText').value.trim() || '—';
+  const errors = [];
+  if (name.length < 3) errors.push('Patient name too short');
+  if (!/^(?:\+?91[-\s]?)?[6-9]\d{9}$/.test(phone.replace(/\s/g,''))) errors.push('Invalid Indian phone number');
+  if (!age || isNaN(age) || +age < 1) errors.push('Enter a valid age');
+  if (address.length < 5) errors.push('Address too short');
+  if (errors.length) { alert('Please fix:\n• ' + errors.join('\n• ')); return; }
+  const msg = `🏥 *Unique Pathology Lab Booking*\n\n👤 *Name:* ${name}\n📞 *Phone:* ${phone}\n🎂 *Age:* ${age}\n📍 *Address:* ${address}\n🌍 *Location:* ${loc}\n📝 *Note:* ${note}\n\nPlease confirm booking. Thank you!`;
+  window.open(`https://wa.me/+917218686012?text=${encodeURIComponent(msg)}`, '_blank');
+  this.reset();
+  document.getElementById('imagePreview').style.display = 'none';
+});
+
+// ── Modal ──
+function closeModal() { document.getElementById('modalOverlay').classList.remove('open'); }
+</script>
+</body>
+</html>
